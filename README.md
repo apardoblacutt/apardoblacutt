@@ -18,48 +18,6 @@ Open to remote opportunities: Data Analyst · BI Analyst · Data Scientist
 | 📈 **[BCB Rates Scraper](https://github.com/apardoblacutt/bcb-rates-scraper)** | Web scraper of the Central Bank of Bolivia's daily rate files (every layout since 2013), refreshed monthly and published as an open dataset | Python · requests · lxml · GitHub Actions | [Live ▶](https://apardoblacutt.github.io/bcb-rates-scraper/) |
 | 💳 **[Personal Finance ETL](https://github.com/apardoblacutt/personal-finance-etl)** | PDF bank statements → deduplication → rules classifier → SQLite → Streamlit budget app with a month-end forecast (synthetic data) | Python · pdfplumber · SQLite · Streamlit | [Live ▶](https://personal-finance-etl.streamlit.app) |
 
-### Other work
-
-- **Interactive financial analysis platform for the banking system** *(prototype in development)*. Uses web scraping
-  to consolidate public data from the banking supervisor (ASFI), the Bolivian Stock Exchange (BBV) and the Central Bank
-  (BCB) into a cloud database of about 16 datasets. Its *Chart* and *Screener* modules let users filter banks and
-  subsectors, define metrics and build their own visualizations.
-- **Regulatory reporting automation** *(Banco PYME Ecofuturo)*. Python ETLs that produce the bank's regulatory
-  reports, cutting **at least 1–2 hours of idle time per process**.
-- **Thesis: Machine Learning Applied to the Bolivian Stock Market** *(UPB)*. K-Means and K-Prototypes on more than
-  13,900 transaction records to segment heterogeneous financial instruments; the models achieved accuracy above 94% on
-  the analyzed dataset.
-
----
-
-### Experience
-
-**Banco PYME Ecofuturo S.A.**
-- **Acting National Head of Capital Structure** · Oct 2026 – Nov 2026. Led and coordinated the Capital Structure team:
-  task allocation, priorities and deadlines.
-- **Capital Structure Analyst** · Dec 2025 – present. Capital management (capital raising, profit reinvestment,
-  dividend distributions, new share issuances, subordinated debt refinancing); fixed-income and debt financing with
-  domestic and international lenders; Python-based, data-driven process improvements.
-- **Financial Assistant** · Aug 2024 – Dec 2025. Financial instrument analysis and modeling of portfolio performance,
-  risk and returns; analytical solutions with Python, machine learning and AI; data extraction, cleaning and
-  structuring workflows from PDFs, web sources and databases; cash-flow forecasting, budgeting, liquidity monitoring
-  and maturity gap analysis.
-
-**Mercantil Santa Cruz Agencia de Bolsa S.A.** · Investment and Finance Intern · Jun 2023 – Sep 2023<br>
-Financial reporting and asset analysis, portfolio allocation strategies, market research, risk-return analysis and forecasts.
-
-**Bolsa Boliviana de Valores (BBV)** · Commerce, Technology and Operations Intern · Jul 2022 – Sep 2022<br>
-Data analysis and visualization tools; reporting automation and dashboards with spreadsheets and Power BI.
-
----
-
-### Education and training
-
-- **BSc in Financial Engineering**, Universidad Privada Boliviana (UPB) · 2020 – 2024 · graduated with honors
-- **Diploma in Data Science and Machine Learning**, UPB
-- Python and Machine Learning for Financial Analysis (Udemy) · CFA Level I Bootcamp (Udemy)
-- English Language Program, advanced level · Nomen Global, Utah, USA
-
 ### Toolbox
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)

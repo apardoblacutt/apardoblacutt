@@ -1,26 +1,12 @@
 ## Hi there 👋
 
-My name is Adrian, and I specialize in turning messy financial data (regulatory bulletins, PDF statements, scraped web
-files) into clean pipelines, dashboards and decisions.
+I'm Adrian, a Financial Engineer specialized in Data Analytics, Business Intelligence, and Data Science, with 3+ years of experience in banking and financial markets.
 
-I'm a **Financial Engineer** with **+3 years in Bolivian banking and capital markets**, and the data side is where I
-build: **Python and SQL pipelines** that extract data from PDFs, websites and databases, and the **dashboards and
-Streamlit apps** that people use to analyze it.
+I build data-driven solutions using Python, SQL, and Power BI, transforming raw and unstructured data into automated pipelines, interactive dashboards, and actionable insights.
 
-📍 La Paz, Bolivia (UTC−4) · Spanish (native), English (advanced/professional), French (basic) ·
-**Open to remote Data Analyst, BI Analyst and Data Scientist roles**
+📍 La Paz, Bolivia · Spanish (Native) · English (Advanced) · French (Basic)
 
----
-
-### What I do
-
-| | |
-|---|---|
-| 🗄️ **SQL and data pipelines** | ETL in Python and SQL: extraction, cleaning, transformation and loading of financial data from PDFs, web sources and databases; web scraping; cloud databases |
-| 📊 **Dashboards and BI** | KPI dashboards and reporting in Power BI, Plotly and interactive HTML; reporting automation |
-| 🧩 **Data apps** | Streamlit apps for financial analysis, deployed on Streamlit Community Cloud and Render, with automated data refreshes |
-| 🤖 **Machine learning** | Clustering and predictive analytics applied to financial instruments |
-| 💼 **Finance** | Capital structure (debt and equity), fixed income, financing structuring, financial modeling, risk and return, portfolios, liquidity and cash flow |
+Open to remote opportunities: Data Analyst · BI Analyst · Data Scientist
 
 ---
 

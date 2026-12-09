@@ -1,6 +1,6 @@
-## Hi, I'm Adrian Pardo 👋
+## Hi there 👋
 
-**Data Analyst · Business Intelligence · Financial Engineering.** I turn messy financial data (regulatory bulletins,
+My name is Adrian, and I specialize turning messy financial data (regulatory bulletins,
 PDF statements, scraped web files) into clean pipelines, dashboards and decisions.
 
 - 🏦 **+3 years in Bolivian banking and capital markets.** Capital Structure Analyst at Banco PYME Ecofuturo, where I

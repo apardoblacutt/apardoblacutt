@@ -8,8 +8,6 @@ PDF statements, scraped web files) into clean pipelines, dashboards and decision
   Santa Cruz Agencia de Bolsa, and at the Bolivian Stock Exchange (BBV).
 - ⚙️ **Automation first.** I built Python ETLs that produce the bank's regulatory reports, cutting **at least 1–2 hours
   of idle time per process**.
-- 🚀 **Co-founder of Willay Solutions**, a BI and data consultancy that builds data products from hard-to-get Bolivian
-  financial data.
 - 🎓 BSc in Financial Engineering, Universidad Privada Boliviana (graduated with honors, 2024) · Diploma in Data
   Science and Machine Learning (UPB).
 - 🌎 La Paz, Bolivia (UTC−4) · Spanish (native), English (advanced/professional), French (basic).

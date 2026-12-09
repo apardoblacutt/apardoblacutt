@@ -3,7 +3,7 @@
 **Data Analyst · Business Intelligence · Financial Engineering.** I turn messy financial data (regulatory bulletins,
 PDF statements, scraped web files) into clean pipelines, dashboards and decisions.
 
-- 🏦 **2.5 years in Bolivian banking and capital markets.** Capital Structure Analyst at Banco PYME Ecofuturo, where I
+- 🏦 **+3 years in Bolivian banking and capital markets.** Capital Structure Analyst at Banco PYME Ecofuturo, where I
   was Acting National Head of Capital Structure (Oct–Nov 2026). Earlier: investment and finance intern at Mercantil
   Santa Cruz Agencia de Bolsa, and at the Bolivian Stock Exchange (BBV).
 - ⚙️ **Automation first.** I built Python ETLs that produce the bank's regulatory reports, cutting **at least 1–2 hours
